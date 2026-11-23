@@ -5068,5 +5068,49 @@
   "gradedAt": null,
   "source": "openfootball",
   "model": "poisson-v2"
+ },
+ "of-it.1-2026-11-23-20:45-juventus-fc-v-venezia-fc": {
+  "id": "of-it.1-2026-11-23-20:45-juventus-fc-v-venezia-fc",
+  "league": "Serie A",
+  "home": "Juventus FC",
+  "away": "Venezia FC",
+  "kickoff": "2026-11-23T19:45:00.000Z",
+  "day": "2026-11-23",
+  "pickType": "1X",
+  "pickLabelEn": "Juventus FC or Draw",
+  "pickLabelAr": "يوفنتوس أو التعادل",
+  "confidence": 92,
+  "bandEn": "Extremely High",
+  "bandAr": "مرتفع جداً جداً",
+  "probs": {
+   "p1": 73,
+   "px": 17,
+   "p2": 10,
+   "over25": 57,
+   "bttsYes": 46,
+   "score": "2-0"
+  },
+  "formH": "W-W-D-L-W",
+  "formA": "L-L-L-L-L",
+  "posH": "7/20",
+  "posA": "20/20",
+  "signals": {
+   "voteAgree": true,
+   "formPick": "1X",
+   "sources": [
+    "season-table",
+    "recent-form",
+    "home-away-split"
+   ]
+  },
+  "postedAt": "2026-11-23T19:30:16.728Z",
+  "messageId": 1175,
+  "dry": false,
+  "status": "posted",
+  "score": null,
+  "won": null,
+  "gradedAt": null,
+  "source": "openfootball",
+  "model": "poisson-v2"
  }
 }
